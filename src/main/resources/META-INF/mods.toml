@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="jjs"
+version="1.0.0"
+displayName="JJS - Jujutsu Shenanigans"
+description='''
+Roblox-style anime fighting abilities for Minecraft: a cursed energy bar,
+four keybound techniques with cooldowns, and a Black Flash critical hit.
+'''
+
+[[dependencies.jjs]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.jjs]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
